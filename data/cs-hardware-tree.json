@@ -1,0 +1,2474 @@
+{
+  "format": "learning-tech-tree/v1",
+  "id": "cs-hardware-tree",
+  "title": "计算机与硬件创造科技树",
+  "subtitle": "软件工程 · 电路与PCB画板 · 嵌入式 · 3D打印制造",
+  "description": "从通用数理与编程基础出发，覆盖计算机核心、电子电路、原理图与PCB画板、单片机嵌入式、3D建模与3D打印结构制造，最终走向软硬一体的独立工程创造。",
+  "version": "1.0",
+  "language": "zh-CN",
+  "education": {
+    "path": "cs-and-hardware-maker",
+    "duration": null,
+    "note": "聚焦实用计算机与硬件制造能力，不包含博士/学位研究路线；可按个人兴趣在软件、PCB或3D打印方向自由侧重。"
+  },
+  "stages": [
+    "入门与基础素养",
+    "数理、物理与工具基础",
+    "核心原理与软件/电路基础",
+    "系统设计、画板与3D建模",
+    "软硬协同、打样与3D打印",
+    "综合工程作品与独立创造"
+  ],
+  "branches": [
+    {
+      "id": "foundation",
+      "label": "通用基础",
+      "en": "FOUNDATIONS",
+      "color": "#d6bd86"
+    },
+    {
+      "id": "mathematics",
+      "label": "数学与统计",
+      "en": "MATHEMATICS",
+      "color": "#83b6df"
+    },
+    {
+      "id": "programming",
+      "label": "编程与研究计算",
+      "en": "PROGRAMMING",
+      "color": "#69bcb2"
+    },
+    {
+      "id": "algorithms",
+      "label": "数据结构与算法",
+      "en": "ALGORITHMS",
+      "color": "#bca0d5"
+    },
+    {
+      "id": "systems",
+      "label": "计算机系统",
+      "en": "SYSTEMS",
+      "color": "#8fa9dc"
+    },
+    {
+      "id": "networks",
+      "label": "网络与通信",
+      "en": "NETWORKS",
+      "color": "#8bbd9b"
+    },
+    {
+      "id": "data",
+      "label": "数据库与数据方法",
+      "en": "DATA",
+      "color": "#8cb7c1"
+    },
+    {
+      "id": "theory",
+      "label": "理论、语言与验证",
+      "en": "THEORY",
+      "color": "#c4ae84"
+    },
+    {
+      "id": "security",
+      "label": "安全与隐私",
+      "en": "SECURITY",
+      "color": "#d28d8c"
+    },
+    {
+      "id": "ai",
+      "label": "人工智能与学习",
+      "en": "AI",
+      "color": "#aeafda"
+    },
+    {
+      "id": "hci",
+      "label": "人机交互与用户研究",
+      "en": "HCI",
+      "color": "#c5b77f"
+    },
+    {
+      "id": "graphics",
+      "label": "图形、仿真与可视化",
+      "en": "GRAPHICS",
+      "color": "#91b8a1"
+    },
+    {
+      "id": "software",
+      "label": "软件工程与合作",
+      "en": "SOFTWARE",
+      "color": "#b3a4c0"
+    },
+    {
+      "id": "electronics",
+      "label": "电路基础与电子工程",
+      "en": "ELECTRONICS",
+      "color": "#e09f67"
+    },
+    {
+      "id": "pcb",
+      "label": "PCB画板与嵌入式",
+      "en": "PCB & EMBEDDED",
+      "color": "#d97d6c"
+    },
+    {
+      "id": "fabrication",
+      "label": "3D建模与3D打印",
+      "en": "3D PRINTING & CAD",
+      "color": "#7ab89c"
+    }
+  ],
+  "sources": [
+    {
+      "id": "design",
+      "title": "Educational design & synthesis",
+      "url": "",
+      "scope": "Core computer science and project-based learning structure."
+    },
+    {
+      "id": "cs2023",
+      "title": "ACM/IEEE-CS/AAAI CS2023",
+      "url": "https://csed.acm.org/",
+      "scope": "Reference for undergraduate computer science core topics."
+    },
+    {
+      "id": "hw_design",
+      "title": "Electronics & Bench Debugging Practice",
+      "url": "",
+      "scope": "Practical DC circuits, components, power regulation, soldering and instrumentation."
+    },
+    {
+      "id": "pcb_design",
+      "title": "EDA, PCB Layout & Embedded Bring-up Guide",
+      "url": "",
+      "scope": "Schematic capture, PCB layout/DRC, DFM manufacturing and MCU firmware bring-up."
+    },
+    {
+      "id": "fab_design",
+      "title": "CAD & Additive Manufacturing (3D Printing) Guide",
+      "url": "",
+      "scope": "Parametric CAD, DfAM rules, slicing profiles and electromechanical enclosure integration."
+    }
+  ],
+  "startId": "cs_start",
+  "endId": "hw_cs_capstone",
+  "nodes": [
+    {
+      "id": "cs_start",
+      "name": "起点：观察、表达与数量意识",
+      "stage": 0,
+      "branch": "foundation",
+      "kind": "milestone",
+      "prereqIds": [],
+      "description": "从可观察的问题出发，用语言、数量和图示表达对象与变化；作为整个示例的学习入口。",
+      "outcome": "记录一个可描述、可计数且能继续提问的日常问题。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_read",
+      "name": "阅读、概念与准确表达",
+      "stage": 0,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_start"
+      ],
+      "description": "辨别一句话中的对象、条件与结论，逐步形成阅读和记录习惯。",
+      "outcome": "用自己的话复述一段说明并保留其条件。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_number",
+      "name": "数、四则运算与估算",
+      "stage": 0,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_start"
+      ],
+      "description": "数量、位值、基本运算和量级估计，为后续代数与计算准备。",
+      "outcome": "对一个实际数量问题给出计算与合理性估计。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_geometry",
+      "name": "形状、坐标与空间关系",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_number"
+      ],
+      "description": "把几何图形和坐标联系起来，理解方向、距离与空间表示。",
+      "outcome": "用坐标描述一个简单图形并计算距离。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_ratio",
+      "name": "比例、单位与数据表示",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_number"
+      ],
+      "description": "理解比例、单位和数量级，辨认不一致单位及误导图表。",
+      "outcome": "将同一数据用统一单位和正确比例呈现。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_algebra",
+      "name": "代数、方程与符号",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_number"
+      ],
+      "description": "用变量表达关系，解基本方程并说明符号含义。",
+      "outcome": "从文字问题建立方程并回代核验。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_functions",
+      "name": "函数、图像与变化",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_algebra",
+        "cs_geometry"
+      ],
+      "description": "认识输入输出、图像和常见函数，不把曲线形状直接当成因果。",
+      "outcome": "比较线性、指数和对数关系的变化。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_logic_intro",
+      "name": "命题、条件与反例",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_read"
+      ],
+      "description": "理解充分必要、条件范围与反例，建立严谨推理的基础。",
+      "outcome": "为一个错误的全称命题构造反例。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_observe",
+      "name": "观察、测量与对照",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_read",
+        "cs_ratio"
+      ],
+      "description": "明确观测量、重复和比较对象，区分事实、推测与测量误差。",
+      "outcome": "设计一次有对照的小观察并记录局限。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_english",
+      "name": "技术英语阅读基础",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_read"
+      ],
+      "description": "逐步掌握说明文与技术术语，查明词义而非机械逐字翻译。",
+      "outcome": "为一段技术说明整理术语与准确摘要。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_digital",
+      "name": "文件、目录与数字信息",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_read"
+      ],
+      "description": "理解文件类型、路径、编码和副本，区分程序与数据。",
+      "outcome": "整理一个能说明输入输出来源的小项目目录。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_probability_intro",
+      "name": "随机、频率与简单概率",
+      "stage": 1,
+      "branch": "foundation",
+      "kind": "core",
+      "prereqIds": [
+        "cs_ratio",
+        "cs_algebra"
+      ],
+      "description": "用重复试验理解随机性，区分事件频率和理论概率。",
+      "outcome": "比较小样本与大样本频率的波动。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_sets",
+      "name": "集合、关系与函数语言",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_logic_intro",
+        "cs_algebra"
+      ],
+      "description": "用集合与映射表达计算对象，区分元素、子集、关系和函数。",
+      "outcome": "为一个数据模型定义集合及其关系。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_proof",
+      "name": "归纳、矛盾与构造证明",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_sets",
+        "cs_logic_intro"
+      ],
+      "description": "学习数学归纳、反证和构造，保证论证依赖的条件明确。",
+      "outcome": "证明一个递归过程的不变量。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_combinatorics",
+      "name": "计数、递推与组合",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_sets",
+        "cs_number"
+      ],
+      "description": "排列组合、递推和计数的适用条件，用于算法与概率。",
+      "outcome": "用两种方法解释一个组合计数结果。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_graphs",
+      "name": "图、树与连通性",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_sets"
+      ],
+      "description": "用顶点边和路径表达关系，区分树、有向图与一般网络。",
+      "outcome": "为一个依赖问题建图并找出可达节点。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_limits",
+      "name": "极限、连续与局部变化",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_functions"
+      ],
+      "description": "建立微积分所需的极限与连续语言，区别值与趋近。",
+      "outcome": "解释一个函数在指定位置的连续性。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_calculus",
+      "name": "微分、积分与基本定理",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_limits"
+      ],
+      "description": "用变化率和累积量理解导数与积分，掌握链式法则。",
+      "outcome": "计算一个目标函数导数并用数值差分比较。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_linear",
+      "name": "矩阵、向量与方程组",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_algebra",
+        "cs_geometry"
+      ],
+      "description": "矩阵运算、消元与向量空间入门，注意维数一致。",
+      "outcome": "求解一个线性系统并解释残差。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_eigen",
+      "name": "特征值、正定性与SVD",
+      "stage": 3,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_linear"
+      ],
+      "description": "理解主方向、二次型和奇异值，服务优化、低秩和稳定性分析。",
+      "outcome": "用奇异值解释一个近奇异系统。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_multi",
+      "name": "多元微分与梯度",
+      "stage": 3,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_calculus",
+        "cs_linear"
+      ],
+      "description": "梯度、Jacobian、Hessian和多变量链式法则。",
+      "outcome": "手算双变量目标的梯度与Hessian。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_probability",
+      "name": "分布、条件概率与期望",
+      "stage": 2,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_probability_intro",
+        "cs_calculus"
+      ],
+      "description": "从离散事件推广到随机变量和分布，明确条件与独立性。",
+      "outcome": "计算条件期望并说明独立假设是否成立。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_statistics",
+      "name": "估计、检验与区间",
+      "stage": 3,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_probability"
+      ],
+      "description": "区分估计量、采样波动、置信区间与实际效应大小。",
+      "outcome": "为重复实验报告适当区间和样本单位。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_optimization",
+      "name": "优化、梯度与约束",
+      "stage": 3,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_multi",
+        "cs_eigen"
+      ],
+      "description": "理解目标函数、局部最优、梯度方法和约束的角色。",
+      "outcome": "比较两种求解策略的收敛与失效情况。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_numerics",
+      "name": "浮点、误差与数值稳定",
+      "stage": 3,
+      "branch": "mathematics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_calculus",
+        "cs_linear"
+      ],
+      "description": "区分数学等价与浮点表现，理解消去、条件数和舍入误差。",
+      "outcome": "展示一个不稳定公式及其稳定替代。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_stochastic",
+      "name": "随机过程与马尔可夫链",
+      "stage": 4,
+      "branch": "mathematics",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_probability",
+        "cs_linear"
+      ],
+      "description": "描述随时间变化的随机状态，说明平稳性和模型假设。",
+      "outcome": "计算一个小型马尔可夫链的状态分布。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_information",
+      "name": "信息熵、编码与互信息",
+      "stage": 4,
+      "branch": "mathematics",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_probability"
+      ],
+      "description": "用概率分布定义不确定性和信息量，区别相关与因果。",
+      "outcome": "计算简单分布的熵并解释量纲。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_program",
+      "name": "变量、控制流与函数",
+      "stage": 2,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_algebra",
+        "cs_digital"
+      ],
+      "description": "选择一门语言实现基本计算，理解输入、状态和返回值。",
+      "outcome": "把一个文字算法实现为可重复运行的函数。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_debug",
+      "name": "错误定位与最小复现",
+      "stage": 2,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_program"
+      ],
+      "description": "用输入、中间状态和边界情况缩小错误范围。",
+      "outcome": "为一次错误给出最小输入和原因。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_arrays",
+      "name": "数组、字符串与索引",
+      "stage": 2,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_program"
+      ],
+      "description": "理解序列操作、边界和可变性，避免越界和别名混淆。",
+      "outcome": "实现并核验一个数组变换。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_recursion",
+      "name": "递归、栈与终止条件",
+      "stage": 2,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_program",
+        "cs_proof"
+      ],
+      "description": "明确基例、递归规模缩小和调用栈，不仅记住语法。",
+      "outcome": "证明一个递归函数终止并追踪调用过程。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_objects",
+      "name": "抽象数据类型与接口",
+      "stage": 3,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_arrays"
+      ],
+      "description": "用不变量和操作契约描述对象，区分接口和实现。",
+      "outcome": "用同一接口替换两种数据结构实现。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_tests",
+      "name": "测试、性质与边界输入",
+      "stage": 3,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_debug",
+        "cs_objects"
+      ],
+      "description": "用真实行为和不变量检验程序，区分测试样例与正确性证明。",
+      "outcome": "让一项边界输入发现实际缺陷。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_git",
+      "name": "版本管理与协作变更",
+      "stage": 2,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_digital"
+      ],
+      "description": "记录差异、提交和回退点，保持代码与实验版本关联。",
+      "outcome": "从指定版本重现一个运行结果。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_cli",
+      "name": "命令行、进程与环境",
+      "stage": 2,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_digital",
+        "cs_program"
+      ],
+      "description": "理解工作目录、环境变量、标准输入输出和退出码。",
+      "outcome": "用命令行运行程序并可靠保存日志。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_c",
+      "name": "内存模型与低层编程",
+      "stage": 3,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_arrays",
+        "cs_cli"
+      ],
+      "description": "用C或等价低层语言认识地址、生命周期和内存布局。",
+      "outcome": "解释一个内存错误的产生与修复。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_build",
+      "name": "编译、链接与依赖",
+      "stage": 3,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_c",
+        "cs_cli"
+      ],
+      "description": "区分源文件、目标文件、库和可执行文件，记录依赖版本。",
+      "outcome": "在干净目录按说明重建程序。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_data_io",
+      "name": "数据格式、解析与接口",
+      "stage": 3,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_objects",
+        "cs_digital"
+      ],
+      "description": "区分文本格式、二进制表示、编码与协议，拒绝不合规格输入。",
+      "outcome": "为一个数据文件设计解析和错误报告。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_async",
+      "name": "异步、事件与取消",
+      "stage": 4,
+      "branch": "programming",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_objects",
+        "cs_debug"
+      ],
+      "description": "理解事件循环、任务生命周期和取消，区分异步与并行。",
+      "outcome": "复现并修复一个异步竞态。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_perf",
+      "name": "性能测量与剖析",
+      "stage": 4,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_tests",
+        "cs_statistics"
+      ],
+      "description": "先明确工作负载和测量方法，再定位热点及开销来源。",
+      "outcome": "给出重复运行的时间分布与瓶颈依据。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_repro",
+      "name": "可复现环境与运行清单",
+      "stage": 4,
+      "branch": "programming",
+      "kind": "core",
+      "prereqIds": [
+        "cs_build",
+        "cs_git",
+        "cs_data_io"
+      ],
+      "description": "记录输入、版本、依赖、参数和输出，不将一次成功当作复现。",
+      "outcome": "让另一人按说明重现一个公开结果。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_complexity",
+      "name": "渐近复杂度与输入规模",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_program",
+        "cs_proof",
+        "cs_functions"
+      ],
+      "description": "分析增长率、最坏与平均情况，区分理论成本和实测耗时。",
+      "outcome": "给一个算法说明时间和空间上界。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_lists",
+      "name": "链表、栈、队列与代价",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_objects",
+        "cs_c"
+      ],
+      "description": "比较抽象操作与存储实现，明确每种操作的成本。",
+      "outcome": "根据工作负载选择并解释一种序列结构。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_hash",
+      "name": "散列、冲突与摊还分析",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_objects",
+        "cs_probability",
+        "cs_complexity"
+      ],
+      "description": "理解散列假设、冲突策略与扩容成本。",
+      "outcome": "测量不同负载因子对操作成本的影响。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_trees",
+      "name": "搜索树、堆与有序结构",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_lists",
+        "cs_complexity"
+      ],
+      "description": "维护排序、平衡或堆不变量，比较查询与更新代价。",
+      "outcome": "实现并用不变量核验一个优先队列。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_search_sort",
+      "name": "搜索、排序与比较下界",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_arrays",
+        "cs_complexity"
+      ],
+      "description": "比较排序与搜索策略，说明输入分布和比较模型。",
+      "outcome": "证明一种排序算法并报告边界输入。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_divide",
+      "name": "分治与递推分析",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_recursion",
+        "cs_complexity"
+      ],
+      "description": "拆分、合并和递推成本，辨认可并行与共享工作。",
+      "outcome": "推导一个分治算法的递推关系。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_dp",
+      "name": "动态规划与状态设计",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_recursion",
+        "cs_proof"
+      ],
+      "description": "从状态、转移、边界与子问题依赖构造解法。",
+      "outcome": "为一个优化问题给出状态和正确性说明。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_greedy",
+      "name": "贪心选择与交换论证",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_proof",
+        "cs_complexity"
+      ],
+      "description": "识别局部选择何时能保证全局结果，主动寻找反例。",
+      "outcome": "证明一个贪心算法并给出另一个问题的反例。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_graph_algo",
+      "name": "遍历、最短路与拓扑序",
+      "stage": 3,
+      "branch": "algorithms",
+      "kind": "core",
+      "prereqIds": [
+        "cs_graphs",
+        "cs_lists",
+        "cs_complexity"
+      ],
+      "description": "选择与边权、方向和环结构相符的图算法。",
+      "outcome": "为依赖图检测环并给出可行拓扑序。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_networkflow",
+      "name": "网络流与匹配",
+      "stage": 4,
+      "branch": "algorithms",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_graph_algo",
+        "cs_proof"
+      ],
+      "description": "理解残量网络、增广和对偶式证据。",
+      "outcome": "解一个匹配问题并解释最优性。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_random_algo",
+      "name": "随机算法与概率保证",
+      "stage": 4,
+      "branch": "algorithms",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_probability",
+        "cs_complexity"
+      ],
+      "description": "说明随机性影响正确性还是运行时间，区分单次失败与期望保证。",
+      "outcome": "分析一个随机算法的失败概率。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_binary",
+      "name": "二进制、逻辑电路与表示",
+      "stage": 2,
+      "branch": "systems",
+      "kind": "core",
+      "prereqIds": [
+        "cs_number",
+        "cs_logic_intro"
+      ],
+      "description": "理解整数、位运算、布尔门与表示范围，不把机器表示等同数学整数。",
+      "outcome": "解释固定宽度加法的溢出。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_arch",
+      "name": "指令、CPU与缓存层次",
+      "stage": 3,
+      "branch": "systems",
+      "kind": "core",
+      "prereqIds": [
+        "cs_binary",
+        "cs_c"
+      ],
+      "description": "连接指令执行、流水线和存储层次，明确所用抽象模型。",
+      "outcome": "用访存模式解释两段程序的速度差别。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_os",
+      "name": "操作系统、进程与资源",
+      "stage": 3,
+      "branch": "systems",
+      "kind": "core",
+      "prereqIds": [
+        "cs_arch",
+        "cs_cli"
+      ],
+      "description": "理解进程隔离、调度和系统调用，区分程序与运行实例。",
+      "outcome": "追踪一个程序从用户调用到系统服务的过程。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_vm",
+      "name": "虚拟内存与地址空间",
+      "stage": 3,
+      "branch": "systems",
+      "kind": "core",
+      "prereqIds": [
+        "cs_os",
+        "cs_c"
+      ],
+      "description": "页表、映射、缺页和保护，区分虚拟地址与物理驻留。",
+      "outcome": "解释一次缺页及其性能影响。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_concurrency",
+      "name": "线程、同步与内存顺序",
+      "stage": 4,
+      "branch": "systems",
+      "kind": "core",
+      "prereqIds": [
+        "cs_os",
+        "cs_tests"
+      ],
+      "description": "用不变量和happens-before分析竞态、死锁与可见性。",
+      "outcome": "复现一个竞态并说明同步为何足够。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_filesystem",
+      "name": "文件系统、一致性与恢复",
+      "stage": 4,
+      "branch": "systems",
+      "kind": "core",
+      "prereqIds": [
+        "cs_os",
+        "cs_data_io"
+      ],
+      "description": "区分缓存、持久化和崩溃恢复，不能把返回成功直接当数据已落盘。",
+      "outcome": "为一项写入设计崩溃时的状态分析。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_virtualize",
+      "name": "虚拟化、容器与隔离",
+      "stage": 4,
+      "branch": "systems",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_os",
+        "cs_vm"
+      ],
+      "description": "理解资源与隔离边界，容器不能代替应用正确性或安全论证。",
+      "outcome": "比较两个部署环境的依赖和隔离假设。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_parallel",
+      "name": "并行算法与加速上限",
+      "stage": 4,
+      "branch": "systems",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_concurrency",
+        "cs_complexity"
+      ],
+      "description": "区分工作量、跨度、通信与同步成本。",
+      "outcome": "比较线程数增长下的加速与瓶颈。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_dist",
+      "name": "分布式模型与部分失败",
+      "stage": 4,
+      "branch": "systems",
+      "kind": "core",
+      "prereqIds": [
+        "cs_network_intro",
+        "cs_concurrency"
+      ],
+      "description": "区分节点故障、网络延迟和不确定时间，明确故障模型。",
+      "outcome": "写出一个分布式服务的正常与失败情景。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_network_intro",
+      "name": "分层协议与端到端通信",
+      "stage": 3,
+      "branch": "networks",
+      "kind": "core",
+      "prereqIds": [
+        "cs_binary",
+        "cs_data_io"
+      ],
+      "description": "理解封装、寻址与协议分层，区分服务接口和内部实现。",
+      "outcome": "追踪一次请求经过的逻辑层次。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_transport",
+      "name": "可靠传输、拥塞与延迟",
+      "stage": 4,
+      "branch": "networks",
+      "kind": "core",
+      "prereqIds": [
+        "cs_network_intro",
+        "cs_probability"
+      ],
+      "description": "区分丢包恢复、流量控制与拥塞控制，明确路径和负载。",
+      "outcome": "解释吞吐、延迟和丢包之间的一个实际权衡。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_routing",
+      "name": "路由、命名与服务发现",
+      "stage": 4,
+      "branch": "networks",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_network_intro",
+        "cs_graph_algo"
+      ],
+      "description": "区分名字、地址与路径，识别缓存与故障变化。",
+      "outcome": "画出一次服务解析和路由选择的过程。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_netmeasure",
+      "name": "网络测量与实验条件",
+      "stage": 4,
+      "branch": "networks",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_transport",
+        "cs_statistics",
+        "cs_perf"
+      ],
+      "description": "考虑时钟、路径变化、背景流量与重复性。",
+      "outcome": "为网络对比实验列出可控与不可控因素。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_relational",
+      "name": "关系模型与数据建模",
+      "stage": 3,
+      "branch": "data",
+      "kind": "core",
+      "prereqIds": [
+        "cs_sets",
+        "cs_data_io"
+      ],
+      "description": "区分实体、键、约束与表表示，避免用文件形状替代数据语义。",
+      "outcome": "为一个小应用设计关系模式与完整性约束。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_sql",
+      "name": "查询、连接与聚合",
+      "stage": 3,
+      "branch": "data",
+      "kind": "core",
+      "prereqIds": [
+        "cs_relational"
+      ],
+      "description": "从关系语义理解查询，不只背语法，处理空值和重复。",
+      "outcome": "说明一个连接查询为何会产生重复行。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_indexes",
+      "name": "索引、执行计划与代价",
+      "stage": 4,
+      "branch": "data",
+      "kind": "core",
+      "prereqIds": [
+        "cs_sql",
+        "cs_trees",
+        "cs_perf"
+      ],
+      "description": "比较扫描、索引和连接计划，明确数据分布和统计假设。",
+      "outcome": "用执行计划解释一个查询性能变化。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_transactions",
+      "name": "事务、隔离与恢复",
+      "stage": 4,
+      "branch": "data",
+      "kind": "core",
+      "prereqIds": [
+        "cs_relational",
+        "cs_concurrency"
+      ],
+      "description": "区分原子性、隔离、持久化及不同异常。",
+      "outcome": "用并发历史展示一种隔离异常。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_data_quality",
+      "name": "数据质量、版本与泄漏",
+      "stage": 4,
+      "branch": "data",
+      "kind": "core",
+      "prereqIds": [
+        "cs_statistics",
+        "cs_data_io"
+      ],
+      "description": "定义样本、缺失、重复和划分，记录数据来源与允许用途。",
+      "outcome": "识别一项数据泄漏并设计正确划分。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_ir",
+      "name": "信息检索与相关性评价",
+      "stage": 4,
+      "branch": "data",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_sql",
+        "cs_statistics"
+      ],
+      "description": "区分召回、排序、相关性标签和查询分布。",
+      "outcome": "为检索系统选择与任务一致的评价指标。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_automata",
+      "name": "自动机、语言与可识别性",
+      "stage": 3,
+      "branch": "theory",
+      "kind": "core",
+      "prereqIds": [
+        "cs_sets",
+        "cs_proof"
+      ],
+      "description": "形式化描述状态机和语言，区分描述能力与实现效率。",
+      "outcome": "为简单语言构造状态机并说明识别范围。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_computability",
+      "name": "可计算性与不可判定性",
+      "stage": 4,
+      "branch": "theory",
+      "kind": "core",
+      "prereqIds": [
+        "cs_automata",
+        "cs_proof"
+      ],
+      "description": "学习归约和停机思想，区分不可判定与实际太慢。",
+      "outcome": "解释一个不可判定结论依赖的模型。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_np",
+      "name": "复杂性类别与归约",
+      "stage": 4,
+      "branch": "theory",
+      "kind": "core",
+      "prereqIds": [
+        "cs_complexity",
+        "cs_proof"
+      ],
+      "description": "区分问题、算法和复杂性类别，正确表达NP与NP完全。",
+      "outcome": "写出一个归约的方向与正确性论证。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_types",
+      "name": "类型、语义与程序推理",
+      "stage": 4,
+      "branch": "theory",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_automata",
+        "cs_objects"
+      ],
+      "description": "用类型规则、求值与语义说明语言行为。",
+      "outcome": "为一个小语言写出类型或求值规则。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_compilers",
+      "name": "解析、IR与代码生成",
+      "stage": 4,
+      "branch": "theory",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_automata",
+        "cs_arch",
+        "cs_build"
+      ],
+      "description": "区分词法、语法、语义和优化，保持转换前后意义。",
+      "outcome": "实现一个小表达式编译或解释管线。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_threat",
+      "name": "威胁模型与安全边界",
+      "stage": 4,
+      "branch": "security",
+      "kind": "core",
+      "prereqIds": [
+        "cs_os",
+        "cs_network_intro"
+      ],
+      "description": "明确资产、参与者、信任边界和攻击者能力，只在授权环境研究。",
+      "outcome": "为一个本地示例系统写威胁模型。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_crypto",
+      "name": "密码学原语与安全目标",
+      "stage": 4,
+      "branch": "security",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_probability",
+        "cs_proof",
+        "cs_threat"
+      ],
+      "description": "区分加密、散列、认证和签名，避免自创密码协议。",
+      "outcome": "说明一项安全目标需要哪类原语。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_appsecurity",
+      "name": "输入、权限与应用防护",
+      "stage": 4,
+      "branch": "security",
+      "kind": "core",
+      "prereqIds": [
+        "cs_threat",
+        "cs_tests",
+        "cs_data_io"
+      ],
+      "description": "从输入验证、最小权限和错误处理理解应用安全。",
+      "outcome": "在本地示例中修复一项权限或输入处理缺陷。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_privacy",
+      "name": "隐私、同意与最小化",
+      "stage": 4,
+      "branch": "security",
+      "kind": "core",
+      "prereqIds": [
+        "cs_data_quality"
+      ],
+      "description": "在数据收集与发布前明确必要性、权限、保留范围和再识别可能。",
+      "outcome": "把一个研究数据计划改成最小必要收集。",
+      "caution": "",
+      "relatedIds": [
+        "cs_threat"
+      ],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_ml",
+      "name": "统计学习与泛化",
+      "stage": 4,
+      "branch": "ai",
+      "kind": "core",
+      "prereqIds": [
+        "cs_probability",
+        "cs_statistics",
+        "cs_linear",
+        "cs_program"
+      ],
+      "description": "区分训练目标、泛化和数据假设，先比较简单基线。",
+      "outcome": "在独立测试划分上报告模型与基线。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_ml_eval",
+      "name": "划分、泄漏与评价指标",
+      "stage": 4,
+      "branch": "ai",
+      "kind": "core",
+      "prereqIds": [
+        "cs_ml",
+        "cs_data_quality"
+      ],
+      "description": "按实体、时间或任务划分数据，不用测试集参与模型选择。",
+      "outcome": "解释一个指标为何对应实际任务。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_userneeds",
+      "name": "用户需求与任务分析",
+      "stage": 3,
+      "branch": "hci",
+      "kind": "core",
+      "prereqIds": [
+        "cs_read",
+        "cs_observe"
+      ],
+      "description": "从实际任务和约束理解交互目标，不把个人偏好当全部用户需求。",
+      "outcome": "写出一个用户目标、场景与可观察成功标准。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_interaction",
+      "name": "交互设计、反馈与可访问性",
+      "stage": 4,
+      "branch": "hci",
+      "kind": "core",
+      "prereqIds": [
+        "cs_userneeds",
+        "cs_program"
+      ],
+      "description": "关注可发现性、反馈、错误恢复和不同访问方式。",
+      "outcome": "制作能用键盘完成主要任务的小原型。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_geometry_compute",
+      "name": "计算几何与几何表示",
+      "stage": 4,
+      "branch": "graphics",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_geometry",
+        "cs_linear",
+        "cs_graph_algo"
+      ],
+      "description": "比较几何对象、拓扑和数值误差，明确退化情形。",
+      "outcome": "为一个几何算法补充退化输入处理。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_render",
+      "name": "图形管线与渲染基础",
+      "stage": 4,
+      "branch": "graphics",
+      "kind": "optional",
+      "prereqIds": [
+        "cs_linear",
+        "cs_calculus",
+        "cs_program"
+      ],
+      "description": "区分几何变换、可见性、采样和光照近似。",
+      "outcome": "实现一个可解释误差来源的小型渲染示例。",
+      "caution": "按研究方向选学；这里的阶段不是统一年限或学位要求。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_visualization",
+      "name": "数据可视化与科学图表",
+      "stage": 4,
+      "branch": "graphics",
+      "kind": "core",
+      "prereqIds": [
+        "cs_statistics",
+        "cs_data_io"
+      ],
+      "description": "明确目标量、单位、范围和不确定性，让视觉表达支持具体问题。",
+      "outcome": "制作一张能复查数据来源的对照图。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_requirements",
+      "name": "需求、契约与范围管理",
+      "stage": 3,
+      "branch": "software",
+      "kind": "core",
+      "prereqIds": [
+        "cs_objects",
+        "cs_userneeds"
+      ],
+      "description": "把目标转化为可验证行为，明确约束与不做范围。",
+      "outcome": "将一个宽泛需求写成可观察验收标准。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_design",
+      "name": "模块、依赖与架构取舍",
+      "stage": 4,
+      "branch": "software",
+      "kind": "core",
+      "prereqIds": [
+        "cs_requirements",
+        "cs_build"
+      ],
+      "description": "按职责和变化理由划分模块，记录接口与关键取舍。",
+      "outcome": "为一个系统画出可解释的模块与数据流。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_integration",
+      "name": "集成、回归与持续交付",
+      "stage": 4,
+      "branch": "software",
+      "kind": "core",
+      "prereqIds": [
+        "cs_tests",
+        "cs_git",
+        "cs_build"
+      ],
+      "description": "建立可重复构建与行为回归，发布不只等于构建成功。",
+      "outcome": "让一次真实变更通过明确的回归流程。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_team",
+      "name": "协作、贡献与项目交接",
+      "stage": 4,
+      "branch": "software",
+      "kind": "core",
+      "prereqIds": [
+        "cs_git",
+        "cs_requirements"
+      ],
+      "description": "明确分工、接口、权限和贡献，不把共享仓库等同共享理解。",
+      "outcome": "交付能被接手者继续推进的项目说明。",
+      "caution": "",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "cs_bachelor",
+      "name": "软件工程综合项目",
+      "stage": 4,
+      "branch": "software",
+      "kind": "core",
+      "prereqIds": [
+        "cs_design",
+        "cs_repro",
+        "cs_visualization"
+      ],
+      "description": "把编程、算法、系统、数据与软件工程方法整合到一个可运行、可测试、可交付的软件项目中。",
+      "outcome": "完成一个结构清晰、带测试与文档的完整软件项目。",
+      "caution": "软件能力是软硬协同系统的重要一环。",
+      "relatedIds": [],
+      "sourceIds": [
+        "design"
+      ]
+    },
+    {
+      "id": "hw_circuit_basics",
+      "name": "直流电路、欧姆定律与安全用电",
+      "branch": "electronics",
+      "stage": 1,
+      "kind": "core",
+      "prereqIds": [
+        "cs_algebra",
+        "cs_observe"
+      ],
+      "relatedIds": [
+        "cs_ratio"
+      ],
+      "description": "理解电压、电流、电阻、功率、串并联分压分流，以及低压实验与强电隔离的安全规范。",
+      "outcome": "手算简单分压与限流电阻电路，并在面包板上安全点亮LED且不烧毁器件。",
+      "caution": "初学阶段仅操作安全低压直流电源，严禁直接触碰市电强电。",
+      "sourceIds": [
+        "hw_design"
+      ]
+    },
+    {
+      "id": "hw_components",
+      "name": "常用元器件：阻容感、二极管与晶体管",
+      "branch": "electronics",
+      "stage": 2,
+      "kind": "core",
+      "prereqIds": [
+        "hw_circuit_basics"
+      ],
+      "relatedIds": [
+        "cs_functions"
+      ],
+      "description": "掌握电阻、电容、电感、稳压二极管、MOSFET 与三极管的工作特性及典型应用电路。",
+      "outcome": "看懂常见器件数据手册（Datasheet）关键参数，用MOSFET搭出电子开关驱动负载。",
+      "caution": "选型必须核对耐压、额定电流与封装散热裕量。",
+      "sourceIds": [
+        "hw_design"
+      ]
+    },
+    {
+      "id": "hw_instruments",
+      "name": "万用表、示波器与电源调试",
+      "branch": "electronics",
+      "stage": 2,
+      "kind": "core",
+      "prereqIds": [
+        "hw_circuit_basics"
+      ],
+      "relatedIds": [
+        "cs_debug"
+      ],
+      "description": "熟练使用数字万用表测通断/电压/电流，使用可调限流电源，以及用示波器观察波形与触发。",
+      "outcome": "用示波器捕获PWM波形或I2C/UART信号，并利用限流电源排查短路故障。",
+      "caution": "测电流时切勿将万用表直接并联到电源两端，注意示波器共地限制。",
+      "sourceIds": [
+        "hw_design"
+      ]
+    },
+    {
+      "id": "hw_analog_power",
+      "name": "电源管理、LDO/DC-DC 与信号调理",
+      "branch": "electronics",
+      "stage": 3,
+      "kind": "core",
+      "prereqIds": [
+        "hw_components",
+        "hw_instruments",
+        "cs_functions"
+      ],
+      "relatedIds": [
+        "cs_calculus"
+      ],
+      "description": "理解线性稳压器（LDO）与开关电源（Buck/Boost）差异、去耦电容配置以及运放/ADC前端信号调理。",
+      "outcome": "设计一路5V转3.3V供电电路及传感器分压/滤波前端，实测纹波在合理范围内。",
+      "caution": "高速或模拟采样电路对电源纹波和地回路非常敏感。",
+      "sourceIds": [
+        "hw_design"
+      ]
+    },
+    {
+      "id": "hw_digital_logic",
+      "name": "数字电路、电平转换与接口保护",
+      "branch": "electronics",
+      "stage": 3,
+      "kind": "core",
+      "prereqIds": [
+        "hw_components",
+        "cs_binary"
+      ],
+      "relatedIds": [
+        "cs_logic_intro"
+      ],
+      "description": "掌握高低电平标准（3.3V/5V）、上拉/下拉电阻、开漏输出、电平转换与防反接/ESD保护。",
+      "outcome": "画出3.3V单片机与5V外设之间的安全电平转换与TVS保护电路。",
+      "caution": "不同电平直接硬连极易损坏MCU引脚。",
+      "sourceIds": [
+        "hw_design"
+      ]
+    },
+    {
+      "id": "hw_soldering",
+      "name": "焊接工艺、热风枪与板级排故",
+      "branch": "electronics",
+      "stage": 4,
+      "kind": "core",
+      "prereqIds": [
+        "hw_instruments",
+        "hw_analog_power"
+      ],
+      "relatedIds": [],
+      "description": "掌握烙铁手工焊接贴片（0603/0805/QFN）、热风枪/加热台回流焊、吸锡带返修与显微镜检查。",
+      "outcome": "独立手工焊接一块含MCU与贴片阻容的PCB并排查虚焊、连锡问题。",
+      "caution": "焊接需注意通风排烟，避免高温烫伤或焊盘脱落。",
+      "sourceIds": [
+        "hw_design"
+      ]
+    },
+    {
+      "id": "hw_eda_intro",
+      "name": "EDA工具入门与器件封装选型",
+      "branch": "pcb",
+      "stage": 2,
+      "kind": "core",
+      "prereqIds": [
+        "hw_components",
+        "cs_digital"
+      ],
+      "relatedIds": [
+        "hw_cad_measure"
+      ],
+      "description": "熟悉立创EDA或KiCad界面，理解符号（Symbol）、封装（Footprint）与3D模型的一一对应关系。",
+      "outcome": "在EDA中为一个常用芯片或传感器自建并校验其原理图符号与PCB封装。",
+      "caution": "封装引脚顺序或焊盘尺寸画错会导致整批板子无法焊接。",
+      "sourceIds": [
+        "pcb_design"
+      ]
+    },
+    {
+      "id": "hw_schematic",
+      "name": "原理图绘制、网络标号与ERC检查",
+      "branch": "pcb",
+      "stage": 3,
+      "kind": "core",
+      "prereqIds": [
+        "hw_eda_intro",
+        "hw_digital_logic"
+      ],
+      "relatedIds": [],
+      "description": "模块化绘制清晰易读的原理图，规范使用网络标号、电源符号，并通过电气规则检查（ERC）。",
+      "outcome": "输出一份包含MCU最小系统、供电与调试接口的完整原理图，且ERC零报错。",
+      "caution": "原理图不仅要能连通，更要方便他人和自己后续调试阅读。",
+      "sourceIds": [
+        "pcb_design"
+      ]
+    },
+    {
+      "id": "hw_pcb_layout",
+      "name": "PCB布局布线、地平面与DRC检查",
+      "branch": "pcb",
+      "stage": 3,
+      "kind": "core",
+      "prereqIds": [
+        "hw_schematic",
+        "hw_analog_power"
+      ],
+      "relatedIds": [
+        "hw_cad_measure"
+      ],
+      "description": "合理规划功能分区、线宽与载流、去耦电容就近放置、完整铺铜地平面以及设计规则检查（DRC）。",
+      "outcome": "完成一块两层或四层PCB的完整布局布线，通过DRC并导出3D预览图。",
+      "caution": "晶振下方避免走高频干扰线，大电流走线需加宽或开窗。",
+      "sourceIds": [
+        "pcb_design"
+      ]
+    },
+    {
+      "id": "hw_dfm_fab",
+      "name": "可制造性(DFM)、BOM整理与打样下单",
+      "branch": "pcb",
+      "stage": 4,
+      "kind": "core",
+      "prereqIds": [
+        "hw_pcb_layout"
+      ],
+      "relatedIds": [
+        "cs_data_io"
+      ],
+      "description": "导出Gerber文件、钻孔文件、BOM清单与SMT贴片坐标，核对板厂工艺极限（线宽/线距/过孔）。",
+      "outcome": "用Gerber查看器检查各层无误后，实际下单打样并核对物料BOM完成采购。",
+      "caution": "下单前务必核对丝印极性标识、定位孔尺寸与板厚要求。",
+      "sourceIds": [
+        "pcb_design"
+      ]
+    },
+    {
+      "id": "hw_mcu_basics",
+      "name": "单片机(MCU)架构、GPIO与中断",
+      "branch": "pcb",
+      "stage": 3,
+      "kind": "core",
+      "prereqIds": [
+        "cs_c",
+        "hw_digital_logic"
+      ],
+      "relatedIds": [
+        "cs_arch"
+      ],
+      "description": "理解STM32/ESP32等主流MCU的时钟树、GPIO推挽/开漏、定时器与外部中断机制。",
+      "outcome": "编写固件实现按键中断消抖与定时器PWM呼吸灯控制。",
+      "caution": "中断服务函数中应避免耗时阻塞操作。",
+      "sourceIds": [
+        "pcb_design"
+      ]
+    },
+    {
+      "id": "hw_bus_protocols",
+      "name": "嵌入式通信：UART、I2C、SPI 与 PWM",
+      "branch": "pcb",
+      "stage": 4,
+      "kind": "core",
+      "prereqIds": [
+        "hw_mcu_basics",
+        "hw_instruments"
+      ],
+      "relatedIds": [
+        "cs_network_intro"
+      ],
+      "description": "掌握常见板级串行总线协议的时序、上拉电阻、地址冲突与逻辑分析仪/示波器抓包调试。",
+      "outcome": "驱动至少一款I2C/SPI传感器与OLED屏幕，并在示波器上验证通信波形。",
+      "caution": "I2C总线上拉阻值不当或忘接共地是最常见的通信失败原因。",
+      "sourceIds": [
+        "pcb_design"
+      ]
+    },
+    {
+      "id": "hw_firmware_bringup",
+      "name": "硬件Bring-up、固件烧录与软硬联调",
+      "branch": "pcb",
+      "stage": 4,
+      "kind": "core",
+      "prereqIds": [
+        "hw_soldering",
+        "hw_dfm_fab",
+        "hw_bus_protocols"
+      ],
+      "relatedIds": [
+        "cs_debug"
+      ],
+      "description": "新板回板后执行：目检→测对地阻值→限流上电→测各路电压→烧录固件→逐模块验证。",
+      "outcome": "成功点亮自制PCB并运行完整交互固件，记录版本迭代缺陷清单。",
+      "caution": "新板严禁未测短路直接满功率上电。",
+      "sourceIds": [
+        "pcb_design"
+      ]
+    },
+    {
+      "id": "hw_cad_measure",
+      "name": "游标卡尺测量、公差与工程图意识",
+      "branch": "fabrication",
+      "stage": 1,
+      "kind": "core",
+      "prereqIds": [
+        "cs_geometry",
+        "cs_ratio"
+      ],
+      "relatedIds": [
+        "cs_observe"
+      ],
+      "description": "学会使用游标卡尺准确测量实物孔距、壁厚与倒角，理解配合间隙与制造误差概念。",
+      "outcome": "测量一个常见硬件模块（如开发板或舵机）的外形与安装孔距并绘制草图尺寸标注。",
+      "caution": "直接按理论零间隙建模会导致3D打印件根本装不进去。",
+      "sourceIds": [
+        "fab_design"
+      ]
+    },
+    {
+      "id": "hw_cad_3d",
+      "name": "参数化3D建模（草图、拉伸与装配）",
+      "branch": "fabrication",
+      "stage": 2,
+      "kind": "core",
+      "prereqIds": [
+        "hw_cad_measure"
+      ],
+      "relatedIds": [
+        "cs_geometry_compute"
+      ],
+      "description": "使用Fusion 360、Onshape或FreeCAD进行全约束草图、拉伸、旋转、倒角及多零件装配设计。",
+      "outcome": "建立一个参数化可调尺寸的盒子或支架模型，并导出高精度STEP/STL文件。",
+      "caution": "养成参数化命名关键尺寸的习惯，方便后续快速修改孔位和壁厚。",
+      "sourceIds": [
+        "fab_design"
+      ]
+    },
+    {
+      "id": "hw_dfam",
+      "name": "面向3D打印的设计(DfAM)：壁厚、悬垂与卡扣",
+      "branch": "fabrication",
+      "stage": 3,
+      "kind": "core",
+      "prereqIds": [
+        "hw_cad_3d"
+      ],
+      "relatedIds": [],
+      "description": "针对增材制造特点优化结构：最小壁厚、45度悬垂原则、孔洞水平打印补偿、热熔螺母预留孔与卡扣间隙。",
+      "outcome": "设计一组带M3热熔螺母孔与卡扣盖板的测试件，验证装配松紧度。",
+      "caution": "层间结合力较弱，受力方向应避免沿Z轴层纹直接拉断。",
+      "sourceIds": [
+        "fab_design"
+      ]
+    },
+    {
+      "id": "hw_slicing",
+      "name": "切片参数、支撑策略与耗材特性",
+      "branch": "fabrication",
+      "stage": 3,
+      "kind": "core",
+      "prereqIds": [
+        "hw_dfam",
+        "cs_digital"
+      ],
+      "relatedIds": [],
+      "description": "掌握Bambu Studio/OrcaSlicer/Cura中的层高、墙层数、填充率、树状支撑，以及PLA/PETG/ABS/TPU特性。",
+      "outcome": "针对同一模型对比不同摆放方向与支撑设置，优化打印耗时与表面质量。",
+      "caution": "耗材受潮会引发拉丝和强度下降，需注意干燥保存。",
+      "sourceIds": [
+        "fab_design"
+      ]
+    },
+    {
+      "id": "hw_3d_printing",
+      "name": "3D打印机实操、调平校准与后处理",
+      "branch": "fabrication",
+      "stage": 4,
+      "kind": "core",
+      "prereqIds": [
+        "hw_slicing"
+      ],
+      "relatedIds": [
+        "cs_debug"
+      ],
+      "description": "掌握首层附着、热床清洁、流量与压力提前校准、常见缺陷（翘边/堵头/错层）排查及打磨装螺母。",
+      "outcome": "独立完成多零件打印，实测关键孔位与外观尺寸符合配合公差。",
+      "caution": "打印ABS/树脂等材料时需做好通风防护。",
+      "sourceIds": [
+        "fab_design"
+      ]
+    },
+    {
+      "id": "hw_enclosure_mecha",
+      "name": "电子外壳设计、PCB定位柱与机电装配",
+      "branch": "fabrication",
+      "stage": 4,
+      "kind": "core",
+      "prereqIds": [
+        "hw_3d_printing",
+        "hw_pcb_layout"
+      ],
+      "relatedIds": [
+        "hw_cad_3d"
+      ],
+      "description": "将EDA导出的PCB 3D模型导入CAD进行干涉检查，设计USB/按键开窗、散热孔、螺柱与线缆走线槽。",
+      "outcome": "打印出与自制PCB完美贴合的定制外壳，完成无干涉的整机组装。",
+      "caution": "务必为接插件拔插空间和元器件最高点留足余量。",
+      "sourceIds": [
+        "fab_design"
+      ]
+    },
+    {
+      "id": "hw_cs_capstone",
+      "name": "软硬一体综合项目与独立创造",
+      "branch": "software",
+      "stage": 5,
+      "kind": "milestone",
+      "prereqIds": [
+        "cs_bachelor",
+        "hw_firmware_bringup",
+        "hw_enclosure_mecha"
+      ],
+      "relatedIds": [],
+      "description": "综合运用软件工程、嵌入式固件、原理图与PCB画板、3D结构设计与打印制造，独立完成一件真实可用的软硬结合作品。",
+      "outcome": "交付完整开源或归档项目：包含代码仓库、原理图/PCB源文件、3D结构模型、实物演示及问题复盘。",
+      "caution": "工程创造贵在闭环迭代，第一版硬件与结构通常需要至少一轮改版优化。",
+      "sourceIds": [
+        "design",
+        "hw_design",
+        "pcb_design",
+        "fab_design"
+      ]
+    }
+  ],
+  "applicationEdges": [
+    {
+      "source": "cs_geometry_compute",
+      "target": "hw_cad_3d",
+      "relation": "application",
+      "reason": "计算几何中的网格与布尔运算有助于理解CAD实体建模与STL导出。"
+    },
+    {
+      "source": "cs_render",
+      "target": "hw_slicing",
+      "relation": "application",
+      "reason": "三维可视化渲染知识有助于理解切片预览与路径显示。"
+    },
+    {
+      "source": "cs_c",
+      "target": "hw_firmware_bringup",
+      "relation": "application",
+      "reason": "低层C语言内存与位操作能力直接支撑嵌入式驱动开发。"
+    },
+    {
+      "source": "cs_git",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "用Git管理代码、PCB工程与CAD版本是软硬一体项目协作与回溯的基础。"
+    },
+    {
+      "source": "cs_userneeds",
+      "target": "hw_enclosure_mecha",
+      "relation": "application",
+      "reason": "人机交互与人体工学需求直接决定硬件外壳的按键布局与握持体验。"
+    },
+    {
+      "source": "cs_interaction",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "良好的交互反馈设计让硬件设备与配套软件更易用。"
+    },
+    {
+      "source": "cs_ml_eval",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "若作品涉及边缘智能或传感器识别，需用规范指标评估模型在端侧的表现。"
+    },
+    {
+      "source": "cs_privacy",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "联网或采集传感器数据的硬件设备需遵循隐私与安全最小化原则。"
+    },
+    {
+      "source": "cs_compilers",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "语言与编译理解提升复杂软件工具链的构建能力。"
+    },
+    {
+      "source": "cs_np",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "问题复杂度边界意识有助于避免在工程中设计不可扩展的暴力算法。"
+    },
+    {
+      "source": "cs_computability",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "理论边界意识有助于理解静态分析与系统验证的局限。"
+    },
+    {
+      "source": "cs_types",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "类型系统思维有助于编写更健壮的工程代码。"
+    },
+    {
+      "source": "cs_netmeasure",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "网络测量方法可用于定位联机或物联网后端延迟瓶颈。"
+    },
+    {
+      "source": "cs_routing",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "服务发现与路由知识支撑分布式或IoT后台架构。"
+    },
+    {
+      "source": "cs_dist",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "部分失败模型有助于设计可靠的云端-设备同步服务。"
+    },
+    {
+      "source": "cs_parallel",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "并行加速思维可用于优化计算密集型应用。"
+    },
+    {
+      "source": "cs_virtualize",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "容器化部署便于复现和交付配套后端服务。"
+    },
+    {
+      "source": "cs_filesystem",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "持久化与一致性知识保障应用数据安全落盘。"
+    },
+    {
+      "source": "cs_transactions",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "事务隔离机制保障多用户或设备并发写入数据的一致性。"
+    },
+    {
+      "source": "cs_indexes",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "索引优化提升数据查询响应速度。"
+    },
+    {
+      "source": "cs_ir",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "检索与相关性排序可用于软件中的搜索模块。"
+    },
+    {
+      "source": "cs_data_quality",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "数据清洗与版本控制保障系统输入数据可靠。"
+    },
+    {
+      "source": "cs_networkflow",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "流与匹配模型可用于资源调度类工程问题。"
+    },
+    {
+      "source": "cs_random_algo",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "随机化方法可用于高效近似、采样与测试生成。"
+    },
+    {
+      "source": "cs_stochastic",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "状态转移建模可用于系统负载或信号建模。"
+    },
+    {
+      "source": "cs_information",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "信息熵与编码思维支撑数据压缩与可靠通信。"
+    },
+    {
+      "source": "cs_visualization",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "数据可视化用于呈现传感器遥测曲线与调试面板。"
+    },
+    {
+      "source": "cs_repro",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "可复现环境清单确保软硬件项目在其他机器上也能顺利编译烧录。"
+    },
+    {
+      "source": "cs_perf",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "性能剖析工具帮助定位软件运行热点。"
+    },
+    {
+      "source": "cs_async",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "异步事件模型适合处理设备连接、UI与网络并发。"
+    },
+    {
+      "source": "cs_crypto",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "密码学原语保障设备认证与通信加密。"
+    },
+    {
+      "source": "cs_english",
+      "target": "hw_components",
+      "relation": "application",
+      "reason": "绝大多数芯片与元器件的数据手册（Datasheet）均为英文原文。"
+    },
+    {
+      "source": "cs_combinatorics",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "组合计数思维有助于分析状态空间与测试用例规模。"
+    },
+    {
+      "source": "cs_eigen",
+      "target": "cs_ml",
+      "relation": "application",
+      "reason": "特征值分解与SVD是降维与机器学习模型分析的基础工具。"
+    },
+    {
+      "source": "cs_multi",
+      "target": "cs_ml",
+      "relation": "application",
+      "reason": "多元梯度与链式法则是机器学习参数更新的核心。"
+    },
+    {
+      "source": "cs_optimization",
+      "target": "cs_ml",
+      "relation": "application",
+      "reason": "优化方法用于求解模型训练与控制参数整定问题。"
+    },
+    {
+      "source": "cs_numerics",
+      "target": "cs_ml",
+      "relation": "application",
+      "reason": "数值稳定性意识避免模型训练与嵌入式定点/浮点运算溢出。"
+    },
+    {
+      "source": "cs_recursion",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "递归思维支撑树形结构遍历与解析器实现。"
+    },
+    {
+      "source": "cs_hash",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "散列表是最常用的工程内存索引与去重结构。"
+    },
+    {
+      "source": "cs_search_sort",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "排序与二分查找支撑高频检索与数据处理任务。"
+    },
+    {
+      "source": "cs_divide",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "分治思路有助于拆分复杂工程计算问题。"
+    },
+    {
+      "source": "cs_dp",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "动态规划适用于路径规划、资源分配等优化子问题。"
+    },
+    {
+      "source": "cs_greedy",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "贪心策略常用于实时调度与轻量级嵌入式近似决策。"
+    },
+    {
+      "source": "cs_appsecurity",
+      "target": "cs_bachelor",
+      "relation": "application",
+      "reason": "输入校验与权限隔离是软件工程上线前的基本安全要求。"
+    },
+    {
+      "source": "cs_integration",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "持续集成与回归测试确保固件与配套软件协同演进不退化。"
+    },
+    {
+      "source": "cs_team",
+      "target": "hw_cs_capstone",
+      "relation": "application",
+      "reason": "规范的交接文档与协作流程让软硬件项目可维护、可复刻。"
+    }
+  ]
+}
